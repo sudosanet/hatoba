@@ -9,3 +9,5 @@ build/
 # エージェント用の worktree
 .claude/worktrees/
 CLAUDE.md
+# Python
+__pycache__/
