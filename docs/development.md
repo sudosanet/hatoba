@@ -44,7 +44,8 @@ xcodebuild -project Hatoba.xcodeproj -scheme Hatoba -configuration Debug \
 | `HATOBA_PLAMO_MODELS` | TranslationServiceTests | 翻訳モデルのフォルダ (リリースの zip を展開したもの。`.aimodel` と `tokenizer.jsonl`)。本物の翻訳器で訳し、キャッシュに入ること |
 | `HATOBA_UPSCALE_GAMES` | RealUpscaleTests (`swift test -c release` で流す。Debug の waifu2x は 30 倍ほど遅く、待ちの上限 32 枚にかかって断られる) | MV/MZ のゲームの**コピー**と、その `img/pictures` の画像 (幅か高さが 200 以上) の名前を `フォルダ#名前` で、`;` で区切って並べる。オンでは描く解像度が上がり、テクスチャが 2 倍の画素になって大きさが変わらないこと。オフでは何も変わらないこと。待つ設定でも止まらないこと |
 | `HATOBA_UPSCALE_TYRANO` | RealUpscaleTests | ティラノの公式サンプルの**コピー** (`data/bgimage/room.jpg` と `data/fgimage/chara/yamato/happy.png` を使う)。背景と立ち絵が CSS で 2 倍の画像になり、大きさとレイヤーの HTML が変わらないこと |
-| `HATOBA_TRANSLATE_TYRANO` | RealTranslationTests | 審査用のサンプル (`Samples/HatobaSample`) の**コピー**。テストのシナリオを流し、本文・名前・glink が訳文に置き換わること |
+| `HATOBA_TRANSLATE_TYRANO` | RealTranslationTests | ノベルのサンプル (`Samples/HatobaSample`) の**コピー**。テストのシナリオを流し、本文・名前・glink が訳文に置き換わること |
+| `HATOBA_TRANSLATE_RPG` | RealTranslationTests | RPG のサンプル (`Samples/HatobaRPGSample`) を `ja` で組み立てたものの**コピー**。色を付けた名前だけの 1 行目が、名前の行のまま訳されること |
 
 - Enigma Virtual Box を調べるときは evbunpack を使う (`python3 -m venv /tmp/evbvenv && /tmp/evbvenv/bin/pip install aplib pefile git+https://github.com/mos9527/evbunpack`)。
 

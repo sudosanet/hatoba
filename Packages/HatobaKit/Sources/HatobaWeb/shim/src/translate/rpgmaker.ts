@@ -43,16 +43,22 @@ export function wrap(text: string, width: number, measure: (s: string) => number
   return out;
 }
 
-/** 話し手の書き方。`line` は 1 行目の【名前】、`code` は名前の枠のプラグインの \\n<名前>。 */
-type NameForm = { kind: 'speaker' } | { kind: 'line' } | { kind: 'code'; letter: string };
+/** 話し手の書き方。`line` は名前だけの 1 行目 (【名前】や \\C[n]名前\\C[0]。前後を pre・post に残す)、`code` は名前の枠のプラグインの \\n<名前>。 */
+type NameForm = { kind: 'speaker' } | { kind: 'line'; pre: string; post: string } | { kind: 'code'; letter: string };
+
+/** 名前だけの行: 【名前】か、色を付けた短い語 (文の句読点を含まない)。 */
+const NAME_LINE = /^(\s*【)([^】]+)(】\s*)$|^(\s*\\C\[\d+\])([^\\。、！？!?.,「」]{1,16}?)((?:\\C\[\d+\])?\s*)$/i;
 
 /** 会話 1 つ分の原文。会話は手で折り返した行をつなぎ、スクロールの文章は行を保つ。 */
 export function source(lines: string[], speaker: string, scroll = false): { name: string; body: string; codes: string[]; form: NameForm; autoClose: boolean } {
   let rest = lines, form: NameForm = { kind: 'speaker' };
   const code = !speaker ? lines.map(l => /\\(n)<([^>]*)>/i.exec(l)).find(Boolean) : null;
-  const line = !speaker && !code && lines.length > 1 ? /^\s*【([^】]+)】\s*$/.exec(lines[0]) : null;
+  const line = !speaker && !code && lines.length > 1 ? NAME_LINE.exec(lines[0]) : null;
   if (code) { speaker = code[2]; rest = lines.map(l => l.replace(code[0], '')); form = { kind: 'code', letter: code[1] }; }
-  else if (line) { speaker = line[1]; rest = lines.slice(1); form = { kind: 'line' }; }
+  else if (line) {
+    speaker = line[2] ?? line[5]; rest = lines.slice(1);
+    form = { kind: 'line', pre: line[1] ?? line[4], post: line[3] ?? line[6] };
+  }
   const autoClose = rest.some(l => /\\\^/.test(l));   // \^ (入力を待たずに閉じる) は流れが変わるので訳文にも付ける
   // \V \N \P \G を展開し、色・アイコンは目印 (marks.ts) にして訳し、訳文で戻す。残りの制御文字は外す
   const body = mark(expand(scroll ? rest.join('\n') : joinLines(rest)));
@@ -147,7 +153,7 @@ function apply(win: any, m: any, j: Job, scroll: boolean): void {
     const body = intact(j.body, j.codes) ? j.body : strip(j.body);
     const lines = wrap(body, width, measure(win)).map(l => unmark(escape(l), j.codes));
     const name = escape(j.name ?? j.speaker);
-    if (j.form.kind === 'line') lines.unshift('【' + name + '】');
+    if (j.form.kind === 'line') lines.unshift(j.form.pre + name + j.form.post);
     if (j.form.kind === 'code') lines[0] = '\\' + j.form.letter + '<' + name + '>' + lines[0];
     if (j.autoClose) lines[lines.length - 1] += '\\^';
     m._texts = lines;

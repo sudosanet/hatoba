@@ -1,6 +1,6 @@
 # Hatoba Sample
 
-App Store の審査で試してもらうための短いノベルゲーム。シナリオと背景は自作で CC0 (`LICENSE.txt`)。
+翻訳のテストに使う短いノベルゲーム。シナリオと背景は自作で CC0 (`LICENSE.txt`)。
 
 ここにはゲームの中身だけを置く。エンジン (`tyrano/`・`index.html`・`data/system/KeyConfig.js`) は、TyranoScript の公開リポジトリの決めた版から組み立てる。
 

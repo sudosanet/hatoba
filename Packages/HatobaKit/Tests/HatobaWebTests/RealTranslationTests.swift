@@ -28,7 +28,40 @@ final class WordsTranslator: GameTranslating {
 /// `HATOBA_TRANSLATE_TYRANO`: ティラノのゲームフォルダの**コピー**。
 nonisolated private let translateTyrano = ProcessInfo.processInfo.environment["HATOBA_TRANSLATE_TYRANO"].map { URL(filePath: $0) }
 
+/// `HATOBA_TRANSLATE_RPG`: RPG のサンプル (Samples/HatobaRPGSample を `ja` で組み立てたもの) の**コピー**。
+nonisolated private let translateRPG = ProcessInfo.processInfo.environment["HATOBA_TRANSLATE_RPG"].map { URL(filePath: $0) }
+
 @Suite(.serialized) struct RealTranslationTests {
+    /// 色を付けた名前だけの 1 行目 (\\C[6]ミオ\\C[0]) は名前として訳し、本文とつなげない。
+    @Test(.enabled(if: translateRPG != nil), .timeLimit(.minutes(3)))
+    func rpgNameLineStaysOnItsOwnLine() async throws {
+        let folder = try #require(translateRPG)
+        let tmp = FileManager.default.temporaryDirectory.appending(path: "hatoba-rtt-\(UUID().uuidString)")
+        defer { try? FileManager.default.removeItem(at: tmp) }
+        let launcher = GameLauncher(locator: GameLocator(openers: .standard), engines: .standard)
+        var plan = try launcher.resolve(folder: folder).makeLaunchPlan(context: LaunchContext(appSupportDirectory: tmp))
+        plan.writePolicy.rules = plan.writePolicy.rules.map { var r = $0; r.realDirectory = tmp.appending(path: UUID().uuidString); return r }
+        let words = WordsTranslator()
+        let game = try WebGame(plan: plan, backup: NoSaveBackup(), dataStore: .nonPersistent(),
+                               translation: GameTranslation(translator: words, target: "en", images: false))
+        let log = MessageLog()
+        game.delegate = log
+        game.load()
+        defer { game.stop() }
+        // 始めるとすぐミオが話しかける (自動実行)。画面外のページは requestAnimationFrame が止まるので、ゲームの時計はテストが進める
+        let shown = await waitUntil(90) {
+            (try? await game.page.callJavaScript("""
+                if (typeof SceneManager !== 'undefined' && SceneManager._scene !== undefined) for (let i = 0; i < 5; i++) SceneManager.updateMain();
+                return !!$gameMessage?._texts?.[1]?.startsWith('EN:')
+                """)) as? Bool ?? false
+        }
+        let texts = (try? await game.page.callJavaScript("return JSON.stringify($gameMessage._texts)")) as? String ?? "nil"
+        #expect(shown, "訳文にならない: \(texts) uncaught: \(log.uncaught.prefix(3))")
+        #expect(texts.hasPrefix(#"["\\C[6]EN: "#) && texts.contains(#"\\C[0]","EN: "#), "名前の行: \(texts)")
+        let msg = words.requests.withLock { $0 }.first { $0.kind == .message }
+        #expect(msg?.text == "おはよう、レン！島へ行く船は、お昼に出るよ。" && msg?.context == "Speaker: ミオ", "\(String(describing: msg))")
+    }
+
     /// 本文 ([r] をまたいでまとめる)・名前・glink が訳文に置き換わり、待つ間に途中経過を出すこと。
     @Test(.enabled(if: translateTyrano != nil), .timeLimit(.minutes(3)))
     func tyranoIsReplaced() async throws {

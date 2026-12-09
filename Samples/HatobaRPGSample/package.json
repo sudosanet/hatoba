@@ -1,0 +1,10 @@
+{
+ "name": "hatoba-rpg-sample",
+ "main": "index.html",
+ "window": {
+  "title": "Hatoba RPG Sample",
+  "width": 1104,
+  "height": 624,
+  "position": "center"
+ }
+}
