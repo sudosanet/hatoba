@@ -1,13 +1,12 @@
-Hatoba Sample
+Hatoba RPG Sample
 
-The scenario (data/scenario), the background images (data/bgimage),
-package.json and main.js were made for this sample and are dedicated to
-the public domain under CC0 1.0:
+Everything in this folder was made for this sample and is dedicated to
+the public domain under CC0 1.0: the data (data), the images (img), the
+plugin (js/plugins), js/plugins.js, fonts/gamefont.css, package.json and
+the tools that generate them (tools).
 https://creativecommons.org/publicdomain/zero/1.0/
 
-The game engine in the tyrano folder and index.html is TyranoScript,
-Copyright (c) 2012-2025 STRIKEWORKS / Shikemokumk (https://tyrano.jp).
-It is free to use for making games, including commercial ones; see
-tyrano's license terms at https://github.com/ShikemokuMK/tyranoscript.
-This folder is a game made with TyranoScript; it is not a
-redistribution of TyranoScript as a tool.
+The game engine (index.html, js/main.js, js/rpg_*.js, js/libs) is not
+included. It is built from the RPG Maker MV CoreScript
+(https://github.com/rpgtkoolmv/corescript), MIT License,
+Copyright (c) 2015 KADOKAWA CORPORATION./YOJI OJIMA; see README.md.

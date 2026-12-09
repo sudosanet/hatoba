@@ -1,6 +1,10 @@
 {
-  "name": "hatoba-sample",
-  "productName": "Hatoba Sample",
-  "version": "1.0.0",
-  "main": "main.js"
+ "name": "hatoba-rpg-sample",
+ "main": "index.html",
+ "window": {
+  "title": "Hatoba RPG Sample",
+  "width": 1104,
+  "height": 624,
+  "position": "center"
+ }
 }

@@ -222,13 +222,13 @@ JS は必要最小限にし、残りは Swift で処理する。シムは TypeSc
 |---|---|
 | 単体 (Swift Testing) | 全 VFS 実装に共通の契約テスト (`GameFileSystemContract`)、ブリッジのテストベクタ (`Tests/HatobaKitTests/Vectors/*.json`)、エンジン検出 (合成フィクスチャ)、ダミーの形式・エンジンで登録だけで起動計画まで通る契約テスト、起動前チェック、バックアップの世代管理 |
 | 互換層 | WebPage の上でシムの各 API を呼ぶ統合テスト (`ShimIntegrationTests`) |
-| 翻訳 | 待ち列・キャッシュ・履歴 (偽の翻訳器)、`/__translate` の応答、ページの fetch で途中経過が届くこと。サンプルのコピーで Tyrano の本文・名前・選択肢と、MV の名前だけの 1 行目が訳文に置き換わること (RealTranslationTests)、本物のモデルで訳してキャッシュに入ること・置き換え記号が残ること |
+| 翻訳 | 待ち列・キャッシュ・履歴 (偽の翻訳器)、`/__translate` の応答、ページの fetch で途中経過が届くこと。ゲームのコピーで Tyrano の本文・名前・選択肢と、MV の名前だけの 1 行目が訳文に置き換わること (RealTranslationTests)、本物のモデルで訳してキャッシュに入ること・置き換え記号が残ること |
 | 外部 | Enigma Virtual Box の見本、本物のサーバーへの通信、翻訳モデル。環境変数を設定したときだけ動く ([development.md](development.md) の 3 章)。実際のゲームを使うテストは置かない |
 
 ## 13. App Store の審査
 
 - 審査メモで「実質ブラウザ (ゲームの HTML と JS を WebKit で表示するだけで、Hatoba 本体は書き換えられない)」と説明する。「ファイルの書き換えを許可」も隠さずに出す。
-- 審査で試すゲームは `Samples/HatobaRPGSample` (自作の小さな RPG。データと画像は CC0 で RTP を使わない。エンジンは RPG Maker MV のコアスクリプト (MIT) の決めた版から組み立てる)。App Store の画像と同じ画面を審査で確かめられる。公開されている MV/MZ のゲームは RTP 入りで第三者の再配布がはっきりしないので使わない。`Samples/HatobaSample` (Tyrano のノベル) はテストに使う。
+- 審査で試すゲームは `Samples/HatobaSample` (自作の小さな RPG。データと画像は CC0 で RTP を使わない。エンジンは RPG Maker MV のコアスクリプト (MIT) の決めた版から組み立てる)。App Store の画像と同じ画面を審査で確かめられる。公開されている MV/MZ のゲームは RTP 入りで第三者の再配布がはっきりしないので使わない。
 - 説明文とスクリーンショットに、商標と他人のゲームを出さない。
 - 落とされたら、「ファイルの書き換えを許可」を GitHub 版だけにして配る。
 

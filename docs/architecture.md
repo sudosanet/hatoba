@@ -67,8 +67,7 @@ Packages/HatobaKit/
   Sources/                            HatobaKit (契約・Engines・Packages・Serving)、HatobaWeb (上の表)
   Plugins/ShimBundler/                shim/ を npm run build で shim.js にしてリソースへ入れる
   Tests/                              HatobaKitTests・HatobaWebTests・HatobaTestSupport (InMemoryFileSystem・NoSaveBackup)
-Samples/HatobaSample/                 テストに使うノベルのサンプル (Tyrano、CC0)
-Samples/HatobaRPGSample/              App Store の審査と画像に使う RPG (MV、CC0。エンジンは MV のコアスクリプトから組み立てる)
+Samples/HatobaSample/                 App Store の審査と画像に使う RPG (MV、CC0。エンジンは MV のコアスクリプトから組み立てる)
 docs/                                 仕様・構成・開発、contracts/bridge.md (ワイヤプロトコル)
 .github/workflows/                    ci.yml
 NOTICE、LICENSES/                     第三者の帰属表示

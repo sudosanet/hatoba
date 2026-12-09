@@ -25,10 +25,10 @@ final class WordsTranslator: GameTranslating {
     }
 }
 
-/// `HATOBA_TRANSLATE_TYRANO`: ティラノのゲームフォルダの**コピー**。
+/// `HATOBA_TRANSLATE_TYRANO`: ティラノのゲームフォルダ (公式のサンプルなど) の**コピー**。
 nonisolated private let translateTyrano = ProcessInfo.processInfo.environment["HATOBA_TRANSLATE_TYRANO"].map { URL(filePath: $0) }
 
-/// `HATOBA_TRANSLATE_RPG`: RPG のサンプル (Samples/HatobaRPGSample を `ja` で組み立てたもの) の**コピー**。
+/// `HATOBA_TRANSLATE_RPG`: サンプル (Samples/HatobaSample を `ja` で組み立てたもの) の**コピー**。
 nonisolated private let translateRPG = ProcessInfo.processInfo.environment["HATOBA_TRANSLATE_RPG"].map { URL(filePath: $0) }
 
 @Suite(.serialized) struct RealTranslationTests {
@@ -94,7 +94,8 @@ nonisolated private let translateRPG = ProcessInfo.processInfo.environment["HATO
                 return '';
                 """)
         }
-        await play("#テスト\nこれは翻訳の[r]\nテストです。[l][r]\n二つ目。[p]\n")
+        // 名前の欄はゲームによって無いので、テストで作る
+        await play("[ptext name=\"chara_name_area\" layer=\"message0\" x=100 y=100 size=26][chara_config ptext=\"chara_name_area\"]\n#テスト\nこれは翻訳の[r]\nテストです。[l][r]\n二つ目。[p]\n")
         var partial = false
         for _ in 0..<100 where !partial {
             partial = await js("return String(document.querySelectorAll('.hatoba-partial').length > 0)") == "true"
