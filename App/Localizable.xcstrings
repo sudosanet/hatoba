@@ -1,0 +1,1196 @@
+{
+  "sourceLanguage": "en",
+  "version": "1.0",
+  "strings": {
+    "About": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "このアプリについて"
+          }
+        }
+      }
+    },
+    "About 430 MB": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "約 430 MB"
+          }
+        }
+      }
+    },
+    "Actual Size": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "等倍"
+          }
+        }
+      }
+    },
+    "Agree and Download": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "同意してダウンロード"
+          }
+        }
+      }
+    },
+    "Allow": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "許可"
+          }
+        }
+      }
+    },
+    "Allow File Rewriting": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ファイルの書き換えを許可"
+          }
+        }
+      }
+    },
+    "Allow Network Access": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ネット接続を許可"
+          }
+        }
+      }
+    },
+    "Allow games to rewrite their own files?": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ゲームによるファイルの書き換えを許可しますか？"
+          }
+        }
+      }
+    },
+    "Applies after restarting Hatoba.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hatoba の再起動後に反映されます。"
+          }
+        }
+      }
+    },
+    "Automatic (%@)": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自動 (%@)"
+          }
+        }
+      }
+    },
+    "Backgrounds": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "背景 (遠景・戦闘背景)"
+          }
+        }
+      }
+    },
+    "Bilinear": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bilinear"
+          }
+        }
+      }
+    },
+    "Both are off by default": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "どちらも既定はオフです"
+          }
+        }
+      }
+    },
+    "Can't delete.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "削除できませんでした。"
+          }
+        }
+      }
+    },
+    "Can't open this game.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "このゲームを開けません。"
+          }
+        }
+      }
+    },
+    "Can't save the screenshot.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "スクリーンショットを保存できません。"
+          }
+        }
+      }
+    },
+    "Cancel": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "キャンセル"
+          }
+        }
+      }
+    },
+    "Character Sprites (Novel Games)": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "立ち絵 (ノベルゲーム)"
+          }
+        }
+      }
+    },
+    "Choose a game folder": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ゲームのフォルダを選んでください"
+          }
+        }
+      }
+    },
+    "Choose the folder that contains “www” and package.json.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "「www」と package.json が入っているフォルダを選んでください"
+          }
+        }
+      }
+    },
+    "Close": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "閉じる"
+          }
+        }
+      }
+    },
+    "Close the window and open the game again.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ウインドウを閉じて、ゲームを開き直してください。"
+          }
+        }
+      }
+    },
+    "Copied": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "コピーしました"
+          }
+        }
+      }
+    },
+    "Copy version, macOS, and chip": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "バージョン・macOS・チップをコピー"
+          }
+        }
+      }
+    },
+    "Delete": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "削除"
+          }
+        }
+      }
+    },
+    "Delete the translation model?": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "翻訳モデルを削除しますか？"
+          }
+        }
+      }
+    },
+    "Delete…": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "削除…"
+          }
+        }
+      }
+    },
+    "Develop": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "開発"
+          }
+        }
+      }
+    },
+    "Developer": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "開発"
+          }
+        }
+      }
+    },
+    "Developer Mode": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "開発者モード"
+          }
+        }
+      }
+    },
+    "Display": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "表示"
+          }
+        }
+      }
+    },
+    "Downloaded": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ダウンロード済み"
+          }
+        }
+      }
+    },
+    "Downloading…": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ダウンロード中…"
+          }
+        }
+      }
+    },
+    "Download…": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ダウンロード…"
+          }
+        }
+      }
+    },
+    "Draw at Retina Resolution": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Retina の解像度で描く"
+          }
+        }
+      }
+    },
+    "Drop a game folder here, or choose one.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ゲームのフォルダをここにドロップするか、選んでください。"
+          }
+        }
+      }
+    },
+    "Enemies": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "敵"
+          }
+        }
+      }
+    },
+    "Export Compatibility Report…": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "互換性レポートを書き出す…"
+          }
+        }
+      }
+    },
+    "Files": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ファイル"
+          }
+        }
+      }
+    },
+    "Follow System": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "システムに合わせる"
+          }
+        }
+      }
+    },
+    "For games that aren't translated.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "翻訳されないゲームがあるときに。"
+          }
+        }
+      }
+    },
+    "For games that don't work": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "動かないゲームの調査用"
+          }
+        }
+      }
+    },
+    "For games that update themselves. Hatoba backs up each file first. Takes effect for the next game you open.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "アップデートするゲーム向け。書き換える前に Hatoba がバックアップします。次に開くゲームから反映されます。"
+          }
+        }
+      }
+    },
+    "Force Translation for All Games": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "全てのゲームで翻訳を強制する"
+          }
+        }
+      }
+    },
+    "Game": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ゲーム"
+          }
+        }
+      }
+    },
+    "Hatoba can't write to the save folder. Saving will fail:": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "セーブフォルダに書き込めません。セーブに失敗します:"
+          }
+        }
+      }
+    },
+    "Hides the switch to the upscaled image, but images can appear up to 1 second later. WebGL games only.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "差し替わる瞬間が見えなくなる代わりに、画像の表示が最大 1 秒遅れます。WebGL のゲームのみ。"
+          }
+        }
+      }
+    },
+    "High": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "強"
+          }
+        }
+      }
+    },
+    "Highest": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最強"
+          }
+        }
+      }
+    },
+    "Images to Upscale": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "拡大する画像"
+          }
+        }
+      }
+    },
+    "Include Images with Transparency": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "透明部分のある画像も拡大"
+          }
+        }
+      }
+    },
+    "Integer Scaling": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Integer Scaling"
+          }
+        }
+      }
+    },
+    "Language": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "言語"
+          }
+        }
+      }
+    },
+    "License": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ライセンス"
+          }
+        }
+      }
+    },
+    "Log": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ログ"
+          }
+        }
+      }
+    },
+    "Low": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "弱"
+          }
+        }
+      }
+    },
+    "Medium": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "中"
+          }
+        }
+      }
+    },
+    "Model: UpConv7 (art)": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "モデル: UpConv7 (art)"
+          }
+        }
+      }
+    },
+    "Mute": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "消音"
+          }
+        }
+      }
+    },
+    "Nearest Neighbor": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nearest Neighbor"
+          }
+        }
+      }
+    },
+    "Nearest Neighbor keeps pixel art sharp. Integer Scaling also keeps the window at whole multiples.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nearest Neighbor はドット絵をくっきり表示します。Integer Scaling はさらにウィンドウを整数倍に固定します。"
+          }
+        }
+      }
+    },
+    "Network": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ネット"
+          }
+        }
+      }
+    },
+    "Network & Files": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ネットとファイル"
+          }
+        }
+      }
+    },
+    "No game was found in this folder.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "このフォルダにはゲームが見つかりません。"
+          }
+        }
+      }
+    },
+    "Noise Reduction": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ノイズ除去"
+          }
+        }
+      }
+    },
+    "None": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "なし"
+          }
+        }
+      }
+    },
+    "OK": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
+        }
+      }
+    },
+    "Open": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "開く"
+          }
+        }
+      }
+    },
+    "Open Game Folder…": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ゲームのフォルダを開く…"
+          }
+        }
+      }
+    },
+    "Open this link in your browser?": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "このリンクをブラウザで開きますか?"
+          }
+        }
+      }
+    },
+    "Open…": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "開く…"
+          }
+        }
+      }
+    },
+    "PLaMo Community License": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PLaMo コミュニティライセンス"
+          }
+        }
+      }
+    },
+    "Pictures (Event Art, Portraits)": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ピクチャ (イベントの絵・立ち絵)"
+          }
+        }
+      }
+    },
+    "Play Anyway": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "このまま遊ぶ"
+          }
+        }
+      }
+    },
+    "Play games in your language": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ゲームを自分の言語で遊ぶ"
+          }
+        }
+      }
+    },
+    "Read Included Text": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "同梱のテキストを読む"
+          }
+        }
+      }
+    },
+    "Redraws text in pictures and buttons.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ピクチャやボタンの文字を訳して描き直します。"
+          }
+        }
+      }
+    },
+    "Reload": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "再読み込み"
+          }
+        }
+      }
+    },
+    "Reset": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "リセット"
+          }
+        }
+      }
+    },
+    "Restart Now": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "今すぐ再起動"
+          }
+        }
+      }
+    },
+    "Runs entirely on this Mac, without going online.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "翻訳はすべて Mac 上で行い、通信はしません。"
+          }
+        }
+      }
+    },
+    "Scaling": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "拡大方式"
+          }
+        }
+      }
+    },
+    "Scaling and image quality": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "拡大と画質"
+          }
+        }
+      }
+    },
+    "Show Backups in Finder": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "バックアップを Finder で表示"
+          }
+        }
+      }
+    },
+    "Show Game Folder in Finder": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ゲームフォルダを Finder で表示"
+          }
+        }
+      }
+    },
+    "Show Images Only After Upscaling": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "拡大し終えてから表示する"
+          }
+        }
+      }
+    },
+    "Show Log": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ログを表示"
+          }
+        }
+      }
+    },
+    "Show Save Folder in Finder": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "セーブフォルダを Finder で表示"
+          }
+        }
+      }
+    },
+    "Shows the Develop menu and allows Safari's Web Inspector. Takes effect for the next game you open.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "開発メニューと Safari の Web インスペクタを使えるようにします。次に開くゲームから反映されます。"
+          }
+        }
+      }
+    },
+    "Some enabled plugins are missing. The game may not work correctly:": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "有効なプラグインの一部が見つかりません。ゲームが正しく動かない可能性があります:"
+          }
+        }
+      }
+    },
+    "Some files the game needs are missing. Extract the game again from the original zip file:": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ゲームに必要なファイルが見つかりません。配布された zip から展開し直してください:"
+          }
+        }
+      }
+    },
+    "Some games send usage data or update themselves. Applies immediately.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "利用状況の送信や自動アップデートを行うゲームもあります。すぐに反映されます。"
+          }
+        }
+      }
+    },
+    "Take Screenshot": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "スクリーンショットを撮る"
+          }
+        }
+      }
+    },
+    "Takes effect for the next game you open.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "次に開くゲームから反映されます。"
+          }
+        }
+      }
+    },
+    "The download failed.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ダウンロードできませんでした。"
+          }
+        }
+      }
+    },
+    "The engine version could not be identified. The game may not work correctly:": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "エンジンのバージョンを特定できません。ゲームが正しく動かない可能性があります:"
+          }
+        }
+      }
+    },
+    "The game files are damaged or unsupported.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ゲームのファイルが壊れているか、対応していない形式です。"
+          }
+        }
+      }
+    },
+    "The game stopped unexpectedly.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ゲームが予期せず停止しました。"
+          }
+        }
+      }
+    },
+    "The game's update could not be applied. Hatoba will try again next time.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ゲームのアップデートを反映できませんでした。次に開いたときにもう一度試します。"
+          }
+        }
+      }
+    },
+    "The original game folders will be changed. Hatoba keeps a copy of each file before it is changed.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "元のゲームフォルダが書き換えられます。書き換える前のファイルは Hatoba がバックアップに残します。"
+          }
+        }
+      }
+    },
+    "The translation model is provided under the PLaMo Community License. To download and use it, you agree to all of its terms, including the commercial use limits and the prohibited uses.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "翻訳モデルは PLaMo コミュニティライセンス契約のもとで提供されます。ダウンロードして使うには、商用利用の条件や禁止事項を含め、この契約のすべての条件に同意してください。"
+          }
+        }
+      }
+    },
+    "These plugins try to run external commands. Hatoba always blocks them:": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "次のプラグインは外部コマンドを実行しようとします。Hatoba では常に無効にしています:"
+          }
+        }
+      }
+    },
+    "Third-party notices": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "サードパーティの表記"
+          }
+        }
+      }
+    },
+    "This game may not work correctly.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "このゲームは正しく動かない可能性があります。"
+          }
+        }
+      }
+    },
+    "Title Screens": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "タイトル画面"
+          }
+        }
+      }
+    },
+    "Translate Games": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ゲームを翻訳"
+          }
+        }
+      }
+    },
+    "Translate Into": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "翻訳先の言語"
+          }
+        }
+      }
+    },
+    "Translate Text in Images (Experimental)": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "画像の中の文字も翻訳する (試験的)"
+          }
+        }
+      }
+    },
+    "Translation": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "翻訳"
+          }
+        }
+      }
+    },
+    "Translation Model": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "翻訳モデル"
+          }
+        }
+      }
+    },
+    "Translations already made stay. You can download the model again later.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "作った訳は残ります。モデルはあとでもう一度ダウンロードできます。"
+          }
+        }
+      }
+    },
+    "Try Again": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "もう一度試す"
+          }
+        }
+      }
+    },
+    "Upscale Large Images with waifu2x (Experimental)": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "大きな画像を waifu2x で 2 倍にする (試験的)"
+          }
+        }
+      }
+    },
+    "Upscaled Images": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "拡大した画像"
+          }
+        }
+      }
+    },
+    "Version": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "バージョン"
+          }
+        }
+      }
+    },
+    "Version %@": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "バージョン %@"
+          }
+        }
+      }
+    },
+    "WebGL games only.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WebGL のゲームのみ。"
+          }
+        }
+      }
+    },
+    "Zoom In": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "拡大"
+          }
+        }
+      }
+    },
+    "Zoom Out": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "縮小"
+          }
+        }
+      }
+    }
+  }
+}

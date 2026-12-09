@@ -1,0 +1,24 @@
+{
+  "originHash" : "42db2450c9019633b5c91cc6c6940fc412c0be69b1d5f05df1f3bd539d2b5bfa",
+  "pins" : [
+    {
+      "identity" : "swift-plamo-translate-coreai",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/sudosanet/swift-plamo-translate-coreai.git",
+      "state" : {
+        "revision" : "60b8b0efb1f39bbc4eaeb3c41ffa4919eb8fae1d",
+        "version" : "0.2.0"
+      }
+    },
+    {
+      "identity" : "swift-waifu2x-coreai",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/sudosanet/swift-waifu2x-coreai.git",
+      "state" : {
+        "revision" : "8b849d2aa742e8ab8b31253789e43e6ef659507a",
+        "version" : "0.2.0"
+      }
+    }
+  ],
+  "version" : 3
+}

@@ -1,0 +1,135 @@
+{
+  "fill-specializations": [
+    {
+      "value": {
+        "automatic-gradient": "display-p3:0.38,0.28,0.68,1.00000"
+      }
+    },
+    {
+      "appearance": "dark",
+      "value": {
+        "automatic-gradient": "display-p3:0.14,0.10,0.30,1.00000"
+      }
+    }
+  ],
+  "groups": [
+    {
+      "name": "Water",
+      "layers": [
+        {
+          "image-name": "04-wave-front.svg",
+          "name": "04-wave-front",
+          "glass": true,
+          "opacity": 0.9
+        }
+      ],
+      "shadow": {
+        "kind": "layer-color",
+        "opacity": 0.4
+      },
+      "translucency": {
+        "enabled": true,
+        "value": 0.3
+      },
+      "specular": true
+    },
+    {
+      "name": "Sails",
+      "layers": [
+        {
+          "image-name": "03-mast.svg",
+          "name": "03-mast",
+          "glass": true,
+          "fill-specializations": [
+            {
+              "appearance": "dark",
+              "value": {
+                "solid": "display-p3:1.000,1.000,1.000,1.00000"
+              }
+            }
+          ]
+        },
+        {
+          "image-name": "03-jib.svg",
+          "name": "03-jib",
+          "glass": true,
+          "opacity": 0.82,
+          "fill-specializations": [
+            {
+              "appearance": "dark",
+              "value": {
+                "solid": "display-p3:1.000,1.000,1.000,1.00000"
+              }
+            }
+          ]
+        },
+        {
+          "image-name": "03-sail.svg",
+          "name": "03-sail",
+          "glass": true
+        }
+      ],
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.3
+      },
+      "translucency": {
+        "enabled": false,
+        "value": 0.5
+      },
+      "specular": true
+    },
+    {
+      "name": "Hull",
+      "layers": [
+        {
+          "image-name": "02-pennant.svg",
+          "name": "02-pennant",
+          "glass": true
+        },
+        {
+          "image-name": "02-deck.svg",
+          "name": "02-deck",
+          "glass": true
+        },
+        {
+          "image-name": "02-hull.svg",
+          "name": "02-hull",
+          "glass": true
+        }
+      ],
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.35
+      },
+      "translucency": {
+        "enabled": false,
+        "value": 0.5
+      },
+      "specular": true
+    },
+    {
+      "name": "Water back",
+      "layers": [
+        {
+          "image-name": "01-wave-back.svg",
+          "name": "01-wave-back",
+          "glass": true,
+          "opacity": 0.7
+        }
+      ],
+      "shadow": {
+        "kind": "layer-color",
+        "opacity": 0.2
+      },
+      "translucency": {
+        "enabled": true,
+        "value": 0.3
+      },
+      "specular": true
+    }
+  ],
+  "supported-platforms": {
+    "squares": "shared"
+  }
+}

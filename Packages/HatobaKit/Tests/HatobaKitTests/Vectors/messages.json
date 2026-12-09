@@ -1,0 +1,17 @@
+{
+  "_comment": "postMessage (JS → ネイティブ) のテストベクタ。expect が null のものは body を JSON 文字列にして渡した BridgeMessage(json:) が nil を返す (不正として捨てる)。",
+  "cases": [
+    { "body": { "type": "console", "level": "warn", "text": "hi" }, "expect": { "type": "console", "level": "warn", "text": "hi" } },
+    { "body": { "type": "console" }, "expect": { "type": "console", "level": "log", "text": "" } },
+    { "body": { "type": "resolution", "width": 1280, "height": 720 }, "expect": { "type": "resolution", "width": 1280, "height": 720 } },
+    { "body": { "type": "resolution", "width": 1280.6, "height": 720 }, "expect": { "type": "resolution", "width": 1280, "height": 720 } },
+    { "body": { "type": "resolution", "width": 0, "height": 720 }, "expect": null },
+    { "body": { "type": "resolution", "width": 99999, "height": 720 }, "expect": null },
+    { "body": { "type": "window.close" }, "expect": { "type": "window.close" } },
+    { "body": { "type": "window.resize", "width": 800, "height": 600 }, "expect": { "type": "window.resize", "width": 800, "height": 600 } },
+    { "body": { "type": "quit" }, "expect": { "type": "unknown", "name": "quit" } },
+    { "body": { "type": "something.new" }, "expect": { "type": "unknown", "name": "something.new" } },
+    { "body": { "no": "type" }, "expect": null },
+    { "body": "string", "expect": null }
+  ]
+}

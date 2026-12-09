@@ -1,0 +1,39 @@
+{
+  "_comment": "/__fs のテストベクタ (docs/contracts/bridge.md)。FSBridgeTests が読む。body / expect.body は UTF-8 文字列、expect.json は JSON として比較する。",
+  "files": {
+    "/package.json": "{\"main\":\"www/index.html\"}",
+    "/www/index.html": "<html></html>",
+    "/www/data/System.json": "{}",
+    "/www/img/が.png": "png"
+  },
+  "disk": {
+    "/www/save/file1.rpgsave": "save1"
+  },
+  "writable": [{ "prefix": "/www/save", "scope": "subtree" }],
+  "cases": [
+    { "name": "exists file", "op": "exists", "p": "/www/index.html", "expect": { "status": 200, "body": "1" } },
+    { "name": "exists missing", "op": "exists", "p": "/www/nope", "expect": { "status": 200, "body": "0" } },
+    { "name": "exists case-insensitive", "op": "exists", "p": "/WWW/DATA/system.json", "expect": { "status": 200, "body": "1" } },
+    { "name": "read", "op": "read", "p": "/www/data/System.json", "expect": { "status": 200, "body": "{}" } },
+    { "name": "read NFD name", "op": "read", "p": "/www/img/が.png", "expect": { "status": 200, "body": "png" } },
+    { "name": "read save on disk", "op": "read", "p": "/www/save/file1.rpgsave", "expect": { "status": 200, "body": "save1" } },
+    { "name": "read missing", "op": "read", "p": "/www/nope.txt", "expect": { "status": 404, "error": "ENOENT" } },
+    { "name": "read directory", "op": "read", "p": "/www", "expect": { "status": 400, "error": "EISDIR" } },
+    { "name": "read escapes root", "op": "read", "p": "/../etc/hosts", "expect": { "status": 403, "error": "EACCES" } },
+    { "name": "stat file", "op": "stat", "p": "/www/index.html", "expect": { "status": 200, "json": { "size": 13, "dir": false }, "jsonHasKeys": ["mtime"] } },
+    { "name": "stat dir", "op": "stat", "p": "/www", "expect": { "status": 200, "json": { "dir": true } } },
+    { "name": "stat missing", "op": "stat", "p": "/x", "expect": { "status": 404, "error": "ENOENT" } },
+    { "name": "readdir merges disk", "op": "readdir", "p": "/www", "expect": { "status": 200, "json": ["data", "img", "index.html", "save"] } },
+    { "name": "readdir NFC names", "op": "readdir", "p": "/www/img", "expect": { "status": 200, "json": ["が.png"] } },
+    { "name": "readdir file", "op": "readdir", "p": "/www/index.html", "expect": { "status": 400, "error": "ENOTDIR" } },
+    { "name": "write save", "op": "write", "p": "/www/save/file2.rpgsave", "body": "new", "expect": { "status": 200 }, "then": { "op": "read", "p": "/www/save/file2.rpgsave", "expect": { "status": 200, "body": "new" } } },
+    { "name": "write outside policy", "op": "write", "p": "/www/js/main.js", "body": "x", "expect": { "status": 403, "error": "EROFS" } },
+    { "name": "mkdir save subdir", "op": "mkdir", "p": "/www/save/sub", "expect": { "status": 200 } },
+    { "name": "mkdir outside", "op": "mkdir", "p": "/www/evil", "expect": { "status": 403, "error": "EROFS" } },
+    { "name": "rename within save", "op": "rename", "p": "/www/save/file1.rpgsave", "to": "/www/save/file9.rpgsave", "expect": { "status": 200 } },
+    { "name": "rename out of save", "op": "rename", "p": "/www/save/file1.rpgsave", "to": "/www/file1.rpgsave", "expect": { "status": 403, "error": "EROFS" } },
+    { "name": "unlink missing", "op": "unlink", "p": "/www/save/none.rpgsave", "expect": { "status": 404, "error": "ENOENT" } },
+    { "name": "unlink outside", "op": "unlink", "p": "/www/index.html", "expect": { "status": 403, "error": "EROFS" } },
+    { "name": "unknown op", "op": "chmod", "p": "/www/index.html", "expect": { "status": 501, "error": "ENOSYS" } }
+  ]
+}

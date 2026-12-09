@@ -1,0 +1,20 @@
+{
+  "name": "hatoba-shim",
+  "private": true,
+  "type": "module",
+  "description": "ゲームのページに注入するシム (Node / NW.js / Electron の再現)。ビルドプラグイン ShimBundler が npm run build (型チェックと esbuild) を呼ぶ",
+  "scripts": {
+    "build": "tsc --noEmit && esbuild src/main.ts --bundle --format=iife --target=safari26 --charset=utf8 --outfile=${SHIM_OUT:-dist}/shim.js"
+  },
+  "devDependencies": {
+    "@types/events": "^3.0.3",
+    "@types/path-browserify": "^1.0.3",
+    "esbuild": "^0.28.2",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "buffer": "^6.0.3",
+    "events": "^3.3.0",
+    "path-browserify": "^1.0.1"
+  }
+}

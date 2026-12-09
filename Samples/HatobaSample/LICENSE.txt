@@ -1,0 +1,13 @@
+Hatoba Sample
+
+The scenario (data/scenario), the background images (data/bgimage),
+package.json and main.js were made for this sample and are dedicated to
+the public domain under CC0 1.0:
+https://creativecommons.org/publicdomain/zero/1.0/
+
+The game engine in the tyrano folder and index.html is TyranoScript,
+Copyright (c) 2012-2025 STRIKEWORKS / Shikemokumk (https://tyrano.jp).
+It is free to use for making games, including commercial ones; see
+tyrano's license terms at https://github.com/ShikemokuMK/tyranoscript.
+This folder is a game made with TyranoScript; it is not a
+redistribution of TyranoScript as a tool.

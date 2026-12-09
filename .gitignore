@@ -1,0 +1,11 @@
+.DS_Store
+# Xcode
+xcuserdata/
+DerivedData/
+build/
+# SwiftPM
+.build/
+.swiftpm/
+# エージェント用の worktree
+.claude/worktrees/
+CLAUDE.md

@@ -1,0 +1,35 @@
+name: ci
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  DEVELOPER_DIR: /Applications/Xcode_27.2.app/Contents/Developer
+
+jobs:
+  test:
+    # セルフホストのランナー (このリポジトリにも登録が要る)
+    runs-on: xcode-27
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Shim
+        working-directory: Packages/HatobaKit/Sources/HatobaWeb/shim
+        run: npm ci --no-audit --no-fund
+
+      # 実ゲームのテストは環境変数が無ければ飛ぶ
+      - name: Test
+        working-directory: Packages/HatobaKit
+        run: swift test
+
+      - name: Build
+        run: xcodebuild -project Hatoba.xcodeproj -scheme Hatoba -configuration Release -derivedDataPath build -skipPackagePluginValidation CODE_SIGNING_ALLOWED=NO build
