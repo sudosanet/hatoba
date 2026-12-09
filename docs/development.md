@@ -81,10 +81,16 @@ Hatoba の窓が隠れているとページの描画が止まり (`visibilitySta
 
 - App Store 版のアーカイブ (自動署名):
   ```sh
+  umask 022   # 他のユーザーが読めないファイルがあると、App Store Connect がアップロードを断る
   xcodebuild archive -project Hatoba.xcodeproj -scheme Hatoba -configuration Release \
     -archivePath build/Hatoba-AppStore.xcarchive -allowProvisioningUpdates \
     DEVELOPMENT_TEAM=<チーム ID> CODE_SIGN_STYLE=Automatic CODE_SIGN_IDENTITY="Apple Development"
   ```
-  アップロードは Xcode の Organizer (Distribute App → App Store Connect) から。
+  アップロードも同じシェル (umask 022) から `xcodebuild -exportArchive` で行う。Organizer から送ると、Xcode が入れるプロファイルが umask 027 の環境では他のユーザーから読めず、App Store Connect に断られる (90255)。
+  ```sh
+  # ExportOptions.plist: method = app-store-connect、destination = upload、teamID、signingStyle = automatic
+  xcodebuild -exportArchive -archivePath build/Hatoba-AppStore.xcarchive -exportPath build/upload \
+    -exportOptionsPlist ExportOptions.plist -allowProvisioningUpdates
+  ```
 - `.github/workflows/ci.yml` は push ごとにテストとビルドを流す。
 - App Store の審査に落ちて GitHub で配るときは、Developer ID 署名 + 公証の DMG を作るワークフローを足す。
