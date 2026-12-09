@@ -1,15 +1,17 @@
 # Hatoba
 
-Windows 向けに配布された Web 技術のゲームを、フォルダのまま Mac で遊べるアプリ。
+[English](README.en.md) | 日本語
+
+Windows 向けの HTML5 ゲームを、フォルダを開くだけで Mac で遊べるアプリです。
 
 ![RPG のマップで会話している画面](docs/images/screenshot-1.png)
 
 ## できること
 
-- **フォルダを開くだけで遊べる。** ゲームのフォルダをウィンドウにドロップするか、選んで開く。exe に固められたゲームもそのまま開ける。
-- **ゲームの文章を翻訳する。** 翻訳は Mac の中で行い、ゲームの文章はどこにも送らない。翻訳モデル (PLaMo 3 Translate 0.8B) は、使うときに設定から 1 回だけダウンロードする。
-- **きれいに大きく表示する。** 拡大方式は Bilinear・Nearest Neighbor・Integer Scaling から選べる。Retina の解像度で描き、大きな画像を waifu2x で 2 倍にする機能もある (試験的)。
-- **安全に遊べる。** ネット接続とゲームのフォルダの書き換えは、どちらも許可するまでオフ。書き換えを許可したときも、上書きする前にバックアップする。ゲームが外部のコマンドを実行しようとしても、いつも止める。
+- ゲームのフォルダを**開くだけで遊べます**。ウィンドウにドロップするか、「開く」で選んでください。1 つの exe にまとめられたゲームも、そのまま開けます。
+- ゲームの文章を **Mac の中で翻訳します**。訳すのは Mac の中だけなので、文章をどこにも送りません。翻訳モデル (PLaMo 3 Translate 0.8B) は、設定から一度ダウンロードすれば使えます。
+- 画面を大きくしても**くっきり表示します**。拡大方式は Bilinear・Nearest Neighbor・Integer Scaling から選べます。WebGL のゲームは Retina の解像度で描き、大きな画像を waifu2x で 2 倍にすることもできます (試験的)。
+- 知らないゲームも**安心して遊べます**。許可しない限り、ゲームはネットにつながらず、フォルダも書き換えません。書き換えを許可したときも、上書きの前にバックアップします。ゲームが外部のコマンドを実行しようとしたときは、いつも止めます。
 
 ![原文と、日本語に訳した同じ場面](docs/images/screenshot-3.png)
 
@@ -17,21 +19,21 @@ Windows 向けに配布された Web 技術のゲームを、フォルダのま�
 
 ## 動作環境
 
-macOS 27 以降。
+macOS 27 以降で動きます。
 
 ## ビルド
 
-Xcode 27.2 で `Hatoba.xcodeproj` を開いてビルドする。コマンドでのビルドとテストは [docs/development.md](docs/development.md) を見る。
+Xcode 27.2 で `Hatoba.xcodeproj` を開き、Hatoba スキームをビルドします。コマンドでのビルドとテストは [docs/development.md](docs/development.md) にあります。
 
 ```sh
 (cd Packages/HatobaKit/Sources/HatobaWeb/shim && npm install)
 (cd Packages/HatobaKit && swift test)
 ```
 
-仕様は [docs/02-spec.md](docs/02-spec.md)、構成は [docs/architecture.md](docs/architecture.md) にある。
+仕様は [docs/02-spec.md](docs/02-spec.md)、構成は [docs/architecture.md](docs/architecture.md) にあります。
 
 ## ライセンス
 
-Hatoba は [Apache License 2.0](LICENSE) で公開している。使っているほかのソフトウェアとモデルのライセンスは [NOTICE](NOTICE) にまとめた。
+Hatoba は [Apache License 2.0](LICENSE) で公開しています。使っているソフトウェアとモデルのライセンスは [NOTICE](NOTICE) にまとめています。
 
-翻訳モデル (PLaMo 3 Translate) はアプリに含めていない。ダウンロードする前に PLaMo Community License への同意を求める。
+翻訳モデル (PLaMo 3 Translate) はアプリに含まれていません。ダウンロードの前に PLaMo Community License への同意をお願いしています。
