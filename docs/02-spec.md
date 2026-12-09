@@ -230,6 +230,7 @@ JS は必要最小限にし、残りは Swift で処理する。シムは TypeSc
 - 審査メモで「実質ブラウザ (ゲームの HTML と JS を WebKit で表示するだけで、Hatoba 本体は書き換えられない)」と説明する。「ファイルの書き換えを許可」も隠さずに出す。
 - 審査で試すゲームは `Samples/HatobaSample` (自作の小さな RPG。データと画像は CC0 で RTP を使わない。エンジンは RPG Maker MV のコアスクリプト (MIT) の決めた版から組み立てる)。App Store の画像と同じ画面を審査で確かめられる。公開されている MV/MZ のゲームは RTP 入りで第三者の再配布がはっきりしないので使わない。
 - 説明文とスクリーンショットに、商標と他人のゲームを出さない。
+- App Store Connect に書く URL: プライバシーポリシーは https://hatoba.sudosan.net/privacy/ 、サポートは https://hatoba.sudosan.net/support/ (日本語は `/ja/` の下)。サイトは別のリポジトリ (sudosanet/hatoba-site) にある。
 - 落とされたら、「ファイルの書き換えを許可」を GitHub 版だけにして配る。
 
 ## 14. 翻訳

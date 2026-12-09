@@ -4,6 +4,8 @@
 
 Windows 向けの HTML5 ゲームを、フォルダを開くだけで Mac で遊べるアプリです。
 
+サイト: https://hatoba.sudosan.net/ja/ (遊べるゲーム・プライバシーポリシー・サポート)
+
 ![RPG のマップで会話している画面](docs/images/screenshot-1.png)
 
 ## できること

@@ -4,6 +4,8 @@ English | [日本語](README.md)
 
 Hatoba lets you play Windows HTML5 games on your Mac. Just open the game folder.
 
+Website: https://hatoba.sudosan.net (supported games, privacy policy, support)
+
 ![A conversation on an RPG map](docs/images/screenshot-en-1.png)
 
 ## Features
